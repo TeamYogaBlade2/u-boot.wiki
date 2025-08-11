@@ -2,4 +2,3 @@
 - [ ] impl `drivers/clk/mediatek/clk-mt6589.c`
 - [ ] impl `arch/arm/mach-mediatek/mt6589/init.c`
 - [ ] emmc support
-- [ ] port watchdog driver
