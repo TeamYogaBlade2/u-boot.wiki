@@ -12,6 +12,7 @@ git clone https://github.com/TeamYogaBlade2/u-boot
 # you may like
 #  clone --filter=blob:none
 #  clone --depth=1
+cd u-boot
 export ARCH=arm
 export CROSS_COMPILE=arm-none-eabi-
 make yoga-tablet-10_defconfig
