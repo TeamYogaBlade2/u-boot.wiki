@@ -8,6 +8,7 @@ Currently, we are porting it as a secondary bootloader (Android boot.img).
 ```
 
 ```
+export ARCH=arm
 export CROSS_COMPILE=arm-none-eabi-
 make yoga-tablet-10_defconfig
 make
