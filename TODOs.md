@@ -1,5 +1,6 @@
-- [ ] impl `drivers/clk/mediatek/clk-mt6589.c`
-- [ ] emmc support
+- impl `drivers/clk/mediatek/clk-mt6589.c`
+- emmc support
+- `CONFIG_LCD` ?
 
 ```editorconfig
 # top-most .editorconfig file
