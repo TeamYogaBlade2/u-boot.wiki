@@ -1,11 +1,12 @@
-- https://github.com/catfish03/u-boot-mt65xx
+## U-Boot port for MT6572 and MT6580
 
-U-Boot port for MT6572 and MT6580
+https://github.com/catfish03/u-boot-mt65xx
 
-- https://github.com/cristianc/u-boot-mt65xx/tree/mt6582
+## U-Boot port for MT6572, MT6580 and MT6582
 
-U-Boot port for MT6572, MT6580 and MT6582
+https://github.com/cristianc/u-boot-mt65xx/tree/mt6582
 
-- https://github.com/mediatek-mainline/u-boot
+## U-Boot port for MT6582?
 
-U-Boot port for MT6582?
+https://github.com/mediatek-mainline/u-boot
+
