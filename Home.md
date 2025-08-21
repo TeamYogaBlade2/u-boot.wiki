@@ -17,7 +17,7 @@ Welcome to the u-boot wiki!
 | 1st bootloader |  N/A  | At least it definitely doesn't work with the current config. |
 | 2nd bootloader |   P   | Current target. |
 | boot           |   Y   | |
-| display        |   P   | |
+| display        |   P   | U-Boot's video support doesn't do the job, but manual filling works. |
 | eMMC           |   N   | |
 | SD Card        |   N   | |
 | USB            |   N   | |
