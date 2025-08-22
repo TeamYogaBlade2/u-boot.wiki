@@ -1,5 +1,12 @@
 Welcome to the u-boot wiki!
 
+## porting priority
+
+1. Display (framebuffer)
+2. USB
+3. Buttons
+3. eMMC
+
 ## Current status
 
 | str | state |
