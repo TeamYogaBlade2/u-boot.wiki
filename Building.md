@@ -15,6 +15,7 @@ git clone https://github.com/TeamYogaBlade2/u-boot
 #  clone --depth=1
 cd u-boot
 ./build.sh
+fastboot flash boot u-boot-mtk.img && fastboot reboot
 ```
 
 manual
