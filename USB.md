@@ -1,0 +1,1 @@
+MT6589's USB is based on Mentor Graphics (INVENTRA?) IP core.
