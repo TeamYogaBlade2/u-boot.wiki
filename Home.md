@@ -32,7 +32,7 @@ Welcome to the u-boot wiki!
 | USB Gadget |   N   | Check https://github.com/TeamYogaBlade2/u-boot/wiki/USB |
 | GPIO       |   N   | LED, buttons? |
 | DMA        |   N   | needed by USB |
-| I2C        |   N   | needed by USB |
+| I2C        |   N   | needed by USB. almost same as MT7623. |
 
 [<img height="500" alt="image" src="https://github.com/user-attachments/assets/ebe495e2-0ac2-4d5c-b815-3ca67f99b8c6" />](https://users.nik.uni-obuda.hu/sima/letoltes/Processor_families_Knowledge_Base_2019/MediaTek's_%20mobile_processor_lines_2019_01_18.pdf)
 
