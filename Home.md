@@ -51,6 +51,7 @@ Welcome to the u-boot wiki!
 | USB Networking |   N   | Low priority, may be implemented. |
 | UART           |  N/A  | I can't access it because I haven't disassembled it. |
 | Buttons        |   N   | volume up/down and power buttons |
+| Reboot         |   N   | |
 
 #### b6000
 
