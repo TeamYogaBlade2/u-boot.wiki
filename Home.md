@@ -11,7 +11,7 @@ Welcome to the u-boot wiki!
 
 | str | state |
 | --- | ----- |
-|  Y | Works |
+|  Y  | Works |
 |  N  | Not Working |
 |  P  | Partial |
 | N/A | Unknown, not checked. You can check it and report via issue(s) |
