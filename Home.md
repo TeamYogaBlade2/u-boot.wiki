@@ -45,7 +45,6 @@ Welcome to the u-boot wiki!
 | 0th bootloader |  N/A  | Probably it can't replace preloader. |
 | 1st bootloader |  N/A  | At least it definitely doesn't work with the current config. |
 | 2nd bootloader |   P   | Current target. |
-| boot           |   Y   | |
 | display        |   P   | At least simple-framebuffer works. |
 | eMMC           |   N   | |
 | SD Card        |   N   | |
