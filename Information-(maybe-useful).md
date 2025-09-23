@@ -2,6 +2,10 @@
 
 https://github.com/catfish03/u-boot-mt65xx
 
+### it was moved to
+
+https://github.com/mt6572-mainline/u-boot
+
 ## U-Boot port for MT6572, MT6580 and MT6582
 
 https://github.com/cristianc/u-boot-mt65xx/tree/mt6582
