@@ -20,17 +20,16 @@ Welcome to the u-boot wiki!
 
 | feat       | state | info |
 | ---------- | ----- | ---- |
-| CPU        |   P   | From postmarketOS mainline support information. Probably enough for U-Boot. |
+| CPU        |   P   | enough for U-Boot. |
 | DRAM       |   P   | No initialization is implemented. |
 | Clock      |   P   | DeviceTree uses fixed-clock. Driver (WIP) is based on MT6580. |
 | Timer      |   Y   | Mainline |
-| IRQ        |   Y   | Mainline |
 | GIC        |   Y   | Mainline |
 | UART       |   Y   | Mainline |
 | Watchdog   |   Y   | Mainline |
 | USB Host   |   N   | not interested... |
 | USB Gadget |   N   | Check https://github.com/TeamYogaBlade2/u-boot/wiki/USB |
-| GPIO       |   N   | LED, buttons? |
+| GPIO       |   N   | |
 | DMA        |   N   | needed by USB (optional) |
 | I2C        |   N   | needed by USB. almost same as MT7623. |
 
