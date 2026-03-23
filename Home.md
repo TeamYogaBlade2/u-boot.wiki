@@ -43,9 +43,9 @@ Welcome to the u-boot wiki!
 | feat           | state | info |
 | -------------- | ----- | ---- |
 | 0th bootloader |  N/A  | Probably it can't replace preloader. |
-| 1st bootloader |  N/A  | At least it definitely doesn't work with the current config. |
-| 2nd bootloader |   P   | Current target. |
-| display        |   P   | At least simple-framebuffer works. |
+| 1st bootloader | Never | preloader checks lk signature. |
+| 2nd bootloader |   P   | target. |
+| display        |   P   | At least simple-framebuffer works? |
 | eMMC           |   N   | |
 | SD Card        |   N   | |
 | USB            |   N   | |
