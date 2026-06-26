@@ -21,9 +21,8 @@ fastboot flash boot u-boot-mtk.img && fastboot reboot
 manual
 ```sh
 export ARCH=arm
-export CROSS_COMPILE=arm-none-eabi-
-make mt6589_lenovo_blade_defconfig
-make
+make HOSTCC=clang mt6589_lenovo_blade_defconfig
+make HOSTCC=clang CROSS_COMPILE=arm-linux-gnueabi- CC=clang
 # TODO: create mtk boot.img
 ```
 
