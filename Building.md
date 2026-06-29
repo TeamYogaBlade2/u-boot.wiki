@@ -22,7 +22,7 @@ manual
 ```sh
 export ARCH=arm
 make HOSTCC=clang mt6589_lenovo_blade_defconfig
-make HOSTCC=clang CROSS_COMPILE=arm-linux-gnueabi- CC=clang AR=clang LD=ld.lld
+make HOSTCC=clang CROSS_COMPILE=arm-linux-gnueabi- CC=clang AR=llvm-ar LD=ld.lld
 ./scripts/gen_compile_commands.py
 # TODO: create mtk boot.img
 ```
